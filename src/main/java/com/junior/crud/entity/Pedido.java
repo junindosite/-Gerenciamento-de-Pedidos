@@ -13,13 +13,15 @@ public class Pedido {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "idkey")
     private Long id;
+
     @Column(name = "data_hora")
     private LocalDateTime data;
+
     private BigDecimal valorTotal;
     private String status;
 
 
-    public Produto(){}
+    public Pedido(){}
 
     public Long getId() {
         return id;
